@@ -1,0 +1,38 @@
+/* SpeedTyper Focus Extension - Simple class-based hiding */
+
+/* Main hiding class - applied to distracting elements */
+.speedtyper-focus-hidden {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+}
+
+/* Clean body styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Light background for better contrast */
+}
+
+/* Enhanced typing area */
+#typing-area,
+[class*="typing"],
+[id*="typing"],
+.test-area,
+#test-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    font-family: 'Courier New', Courier, monospace; /* Monospace font for typing */
+    font-size: 24px; /* Larger font size for better readability */
+    color: #333; /* Dark text color for contrast */
+}
+
+/* Utility class for hiding elements */
+.hidden,
+.speedtyper-focus-hidden {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+}

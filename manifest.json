@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "SpeedTyper Focus Extension",
+  "version": "1.0",
+  "description": "Enhances the touch typing experience on speedtyper.dev by removing distractions.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.speedtyper.dev/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "speedtyper-focus@extension.local",
+      "strict_min_version": "109.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.speedtyper.dev/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icon.svg"
+  },
+  "options_page": "options/options.html",
+  "icons": {
+    "128": "icon.svg"
+  }
+}

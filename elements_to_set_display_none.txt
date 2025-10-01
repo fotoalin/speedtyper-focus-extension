@@ -1,0 +1,10 @@
+here are the elements that need to have display set to none and opacity set to 0:
+
+<div class="flex flex-col max-w-5xl w-full h-full justify-center relative">
+
+<div class="absolute bottom-0 mb-12 sm:mb-24 flex w-full justify-center" style="/*! display: ; */">
+
+<div class="w-full h-10 px-2">
+
+<div class="flex justify-center h-full w-full 
+      ">

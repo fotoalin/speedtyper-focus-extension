@@ -1,0 +1,1 @@
+// This file handles background tasks for the extension, such as managing events and maintaining state.
